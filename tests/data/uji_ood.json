@@ -1,0 +1,154 @@
+[
+ {
+  "input": "cara menang di akhir permainan catur",
+  "expected": "teknik_endgame"
+ },
+ {
+  "input": "kenapa aku selalu kalah terus",
+  "expected": "kesalahan_pemula"
+ },
+ {
+  "input": "tips cepat mahir bermain catur",
+  "expected": "latihan_catur"
+ },
+ {
+  "input": "apa langkah awal terbaik di catur",
+  "expected": "strategi_opening"
+ },
+ {
+  "input": "bidak mana yang paling kuat",
+  "expected": "gerakan_menteri"
+ },
+ {
+  "input": "bagaimana cara menang dengan raja dan benteng saja",
+  "expected": "teknik_endgame"
+ },
+ {
+  "input": "permainan catur berakhir seri kapan",
+  "expected": "remis_stalemate"
+ },
+ {
+  "input": "nilai bidak yang paling tinggi apa",
+  "expected": "nilai_poin_bidak"
+ },
+ {
+  "input": "main catur pakai notasi gimana cara menulisnya",
+  "expected": "notasi_catur"
+ },
+ {
+  "input": "selamat pagi, bagaimana cara rokade",
+  "expected": "aturan_rokade"
+ },
+ {
+  "input": "apa kesalahan terbesar pemula main catur",
+  "expected": "kesalahan_pemula"
+ },
+ {
+  "input": "terima kasih coach, sampai jumpa",
+  "expected": "pamit"
+ },
+ {
+  "input": "menteri dan benteng, mana yang lebih berharga",
+  "expected": "nilai_poin_bidak"
+ },
+ {
+  "input": "pion bisa jadi menteri kalau sampai ujung?",
+  "expected": "aturan_promosi"
+ },
+ {
+  "input": "gimana cara menang main free fire",
+  "expected": "fallback"
+ },
+ {
+  "input": "pemain basket terbaik sepanjang masa siapa",
+  "expected": "fallback"
+ },
+ {
+  "input": "cara bermain gitar untuk pemula",
+  "expected": "fallback"
+ },
+ {
+  "input": "tips main badminton biar jago",
+  "expected": "fallback"
+ },
+ {
+  "input": "bagaimana strategi menang lomba lari",
+  "expected": "fallback"
+ },
+ {
+  "input": "apa pembukaan yang bagus untuk presentasi",
+  "expected": "fallback"
+ },
+ {
+  "input": "raja ampat itu di mana",
+  "expected": "fallback"
+ },
+ {
+  "input": "harga kuda pacuan berapa",
+  "expected": "fallback"
+ },
+ {
+  "input": "cara menang tender proyek",
+  "expected": "fallback"
+ },
+ {
+  "input": "main game apa yang seru",
+  "expected": "fallback"
+ },
+ {
+  "input": "latihan lari pagi tiap hari",
+  "expected": "fallback"
+ },
+ {
+  "input": "kenapa aku selalu telat bangun",
+  "expected": "fallback"
+ },
+ {
+  "input": "tips belajar pemrograman python dari nol",
+  "expected": "fallback"
+ },
+ {
+  "input": "cara bikin kopi susu",
+  "expected": "fallback"
+ },
+ {
+  "input": "kapan ujian akhir semester dimulai",
+  "expected": "fallback"
+ },
+ {
+  "input": "bagaimana cara naik gaji",
+  "expected": "fallback"
+ },
+ {
+  "input": "siapa presiden pertama amerika",
+  "expected": "fallback"
+ },
+ {
+  "input": "film terbaik tahun ini",
+  "expected": "fallback"
+ },
+ {
+  "input": "rating film avengers berapa",
+  "expected": "fallback"
+ },
+ {
+  "input": "puzzle tebak gambar online",
+  "expected": "fallback"
+ },
+ {
+  "input": "cuaca hari ini hujan ga",
+  "expected": "fallback"
+ },
+ {
+  "input": "resep ayam bakar madu",
+  "expected": "fallback"
+ },
+ {
+  "input": "cara menghafal rumus matematika",
+  "expected": "fallback"
+ },
+ {
+  "input": "dimana beli sepatu lari murah",
+  "expected": "fallback"
+ }
+]
