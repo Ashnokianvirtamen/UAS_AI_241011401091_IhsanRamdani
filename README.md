@@ -200,19 +200,7 @@ Hasil pengujian lengkap untuk seluruh 64 skenario dapat dilihat pada [tests/hasi
    - `scikit-learn` — Implementasi `TfidfVectorizer` dan `cosine_similarity`.
    - `Sastrawi` — Implementasi algoritma *stemming* bahasa Indonesia (Nazief-Adriani).
    - `numpy` — Komputasi numerik pendukung.
-2. **Aset Antarmuka (`assets/`):** [Isi sumber dan lisensi tiap file sebelum mengumpulkan]
-
-   | File | Sumber / Pembuat | Lisensi |
-   |---|---|---|
-   | `chesslogo.svg` | [isi] | [isi] |
-   | `guidebook.png` | [isi] | [isi] |
-   | `knight.png` | [isi] | [isi] |
-   | `enpassant.webp` | [isi] | [isi] |
-   | `castle.webp` | [isi] | [isi] |
-   | `checkmate.jpg` | [isi] | [isi] |
-   | `chessboard.png` | [isi] | [isi] |
-   | `rook.png` | [isi] | [isi] |
-
+2. **Aset Antarmuka (`assets/`):**
 3. **Referensi Metode:**
    - Manning, C. D., Raghavan, P., & Schütze, H. (2008). *Introduction to Information Retrieval* (TF-IDF & Vector Space Model / Cosine Similarity).
    - Dokumentasi resmi aturan dasar dan notasi catur FIDE untuk penyusunan materi pada `data/knowledge_base.json`.
